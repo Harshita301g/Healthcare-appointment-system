@@ -1,0 +1,26 @@
+:root{--ink:#14262b;--muted:#5b6f74;--bg:#f4f8f8;--card:#fff;--teal:#0e5a63;--teal-d:#0a444b;--mint:#dcefec;--line:#d6e2e3;--amber:#b36b00;--red:#b3261e;--green:#1c6b45}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--teal);color:#fff;padding:14px 24px;display:flex;justify-content:space-between;align-items:center}
+header h1{font:600 20px Georgia,serif;margin:0}
+header button{margin:0;background:transparent;border:1px solid #fff}
+main{max-width:860px;margin:24px auto;padding:0 16px;display:grid;gap:20px}
+section{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}
+h2{font:600 18px Georgia,serif;margin:0 0 12px}
+label{display:block;font-size:14px;color:var(--muted);margin:10px 0 4px}
+input,select,textarea,button{font:inherit;padding:9px 11px;border:1px solid var(--line);border-radius:6px;width:100%}
+button{background:var(--teal);color:#fff;border:0;cursor:pointer;margin-top:14px;width:auto;padding:9px 18px}
+button:hover{background:var(--teal-d)}
+button.ghost{background:transparent;color:var(--teal);border:1px solid var(--teal);margin:0 0 0 8px;padding:5px 12px}
+:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+.slots{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.slot{margin:0;background:var(--mint);color:var(--teal-d);padding:6px 12px}
+.slot.on{background:var(--teal);color:#fff}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.sub{color:var(--muted);font-size:14px}
+.tag{font-size:13px;padding:2px 8px;border-radius:99px;background:var(--mint)}
+.cancelled{color:var(--red)}.completed{color:var(--green)}.booked{color:var(--amber)}
+.msg{margin-top:10px;font-size:14px;min-height:20px}
+.err{color:var(--red)}.ok{color:var(--green)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.cols{grid-template-columns:1fr}.row{flex-direction:column;align-items:flex-start}}
